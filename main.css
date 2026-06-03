@@ -1,0 +1,243 @@
+/*
+  Metodología BEM (BLOCK - ELEMENT - MODIFIER)
+  BEM es una metodología de trabajo para la escritura del CSS. Corresponde a las siglas Block Element Modifier y básicamente permite definir el CSS agrupando las reglas en esos tres elementos, el bloque, el elemento y el modificador.
+  La clave de BEM se basa en fijar una manera clara y predecible para definir las clases CSS y otros selectores, lo cual nos ayuda a evitar conflictos, garantizar que cada componente esté claramente separado y se pueda reutilizar con más facilidad. Sus efectos positivos se aprecian sobre todo en proyectos medianos o grandes.
+
+*/
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background-color: #444;
+  font-family: Arial, sans-serif;
+}
+
+
+/* HEADER */
+.header {
+  background-color: #222;
+  height: 160px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+.header__title {
+  color: lightgreen;
+}
+.nav {
+  align-self: flex-end;
+}
+.nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+}
+.nav__item {
+  /* margin-left: 14px; */
+  color: #fff; 
+}
+.nav__link {
+  text-decoration: none;
+  color: #ddd;
+  font-weight: bold;
+}
+.nav__link:hover {
+  text-decoration: underline;
+}
+
+
+/* SECTION-WELCOME */
+.section-welcome {
+  padding: 40px 40px;
+  text-align: center;
+}
+.section-welcome__title {
+  color: lightblue;
+  margin-bottom: 40px;
+}
+.section-welcome__text {
+  text-align: left;
+  margin: 25px 0;
+}
+.button {
+  background-color: lightskyblue;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  width: 120px;
+  height: 28px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.button:active {
+  transform: scale(0.91);
+}
+
+
+/* SECTION-SERVICES */
+.section-services {
+  padding: 40px 40px;
+  text-align: center;
+}
+.section-services__title {
+  color: lightblue;
+  margin-bottom: 40px;
+}
+.section-services__content {
+  display: flex;
+}
+.article {
+  padding: 10px 15px; 
+  background-color: #343333;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.article:nth-child(even) {
+  background-color: #555;
+}
+.article__title {
+  color:#e7b66c;
+  margin: 0 0 10px;
+}
+.article__text {
+  margin-bottom: 30px;
+}
+.article__link {
+  display: inline-block;
+  text-decoration: none;
+  color: #ccc;
+  margin-top: auto;
+}
+.article__link:active {
+  transform: scale(0.96)
+}
+
+
+/* GALLERY */
+.gallery {
+  text-align: center;
+  padding: 40px 40px;
+}
+.gallery__title {
+  text-align: center;
+  color: lightblue;
+  margin-bottom: 40px;
+}
+
+.gallery__item {
+  border: 1px solid lightslategrey;
+  padding: 20px 0;
+  width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 10px;
+  background-color: #343333;
+}
+.gallery__image {
+  margin-bottom: 10px;
+}
+.gallery__description {
+  color: lightgray
+}
+
+/* PRICING */
+.pricing {
+  text-align: center;
+  padding: 40px 40px;
+}
+.pricing__title {
+  color: lightblue;
+  margin-bottom: 40px;
+}
+.pricing__table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 15px;
+  background-color: #aaa;
+  overflow: hidden;
+}
+tbody .pricing__row:hover {
+  background-color: #666;
+}
+.pricing__table th,
+.pricing__table td {
+  /* border: 1px solid #ccc; */
+  padding: 18px;
+}
+
+/* CONTACT */
+.contact-form {
+    padding: 40px 40px;
+    /* text-align: center; */
+}
+
+.contact-form__title {
+    text-align: center;
+    color: lightblue;
+    margin-bottom: 40px;
+}
+
+.contact-form__form {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.contact-form__group {
+    margin-bottom: 1.25rem;
+}
+
+.contact-form__label {
+    display: block;
+    margin-bottom: .5rem;
+    font-weight: 600;
+}
+
+.contact-form__input,
+.contact-form__textarea {
+    width: 100%;
+    padding: .9rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.contact-form__input:focus,
+.contact-form__textarea:focus {
+    outline: none;
+    border-color: lightgreen;
+}
+
+.button--big {
+  padding: 20px 0;
+  width: 100%;
+  height: 50px;
+}
+
+.footer {
+  background-color: #1c2233;
+  color: #aaa;
+  text-align: center;
+  padding: 20px
+}
+
+.footer__address {
+  color: #cbd5e1;
+  font-size: 18px;
+}
+
+/* <hr> */
+.separator {
+  border: 0;
+  height: 1px;
+  background: gray;
+  margin: 8px 20px;
+}
